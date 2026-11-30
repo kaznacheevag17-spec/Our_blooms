@@ -69,7 +69,9 @@ main h1{
 .flowers-grid .left{
   width: 170px;
 }
-.flowers-grid .left h2{
+.flowers-grid .left h2,
+.services-left
+{
   font-size: 14px;
   font-weight: 700;
   line-height: 140% ;
@@ -128,7 +130,11 @@ main h1{
 
 .services-left{
   width: 203px;
+  
+
 }
+
+
 
 .services-item{
   display: flex;
@@ -142,6 +148,7 @@ main h1{
   font-size:50px;
   line-height: 140%;
   letter-spacing: -2%;
+
 }
 
 .services-item-text p{
