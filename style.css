@@ -1,45 +1,95 @@
 *{
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
+    font-family: "Outfit", sans-serif;
+}
+
+body{
     margin: 0 40px;
 }
 
-header{
-}
-
-nav{
+.header{
+    border-bottom: 3px solid #ababab;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    margin-bottom: 68px;
+    height: 82px;
 }
 
-nav p{
-    text-decoration: none;
+.header p{
     color: #2C2825;
-    font-weight: bold;
+    font-weight: 700;
     font-family: "Caprasimo", serif;
+    font-size: 1.5em;
 }
 
 .nav-items {
     display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 50px
+    gap: 40px;
 }
 .nav-items a{
     text-decoration: none;
-    color: #2C2825
+    color: #2C2825;
+    font-weight: 700;
 }
 
-.head-main{
-
+.head-main{ 
+   width: 93.6vw;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   gap: 44px;
+   margin-top: 68px; 
+   margin-left: 10px;
 }
 
 .head-main img{
-    width: 93vw;
+    width: 94%;
 }
 
-hr{
+.main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
 
+.main-text{
+    width:70%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding-top: 120px;
+}
+
+.main-text p{
+    font-weight: 700;
+    line-height: 140%;
+    letter-spacing: 2%;
+    color: #575757
+}
+
+.main-text h1{
+    font-weight: 700;
+    line-height: 110%;
+    letter-spacing: -2.5%;
+    color: #171615;
+    text-align: center;
+    font-size: 320%;
+}
+
+.button-us{
+    width: 8em;
+    height: 2.5em;
+    background-color: #FFC800;
+    border:#FFC800 1px solid ;
+    border-radius: 4px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    font-weight: 700;
+    line-height: 140%;
+    letter-spacing: 2%;
 }
