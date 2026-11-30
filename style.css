@@ -49,6 +49,7 @@ body {
 
 .section1{
   margin-top: 44px;
+  padding-bottom: 100px;
 }
 
 main h1{
@@ -65,10 +66,10 @@ main h1{
   flex-direction: row;
 }
 
-.left{
+.flowers-grid .left{
   width: 170px;
 }
-.left h2{
+.flowers-grid .left h2{
   font-size: 14px;
   font-weight: 700;
   line-height: 140% ;
@@ -119,4 +120,44 @@ main h1{
   color: #00000080;
 }
 
+.services{
+  display: flex;
+  flex-direction: row;
 
+}
+
+.services-left{
+  width: 203px;
+}
+
+.services-item{
+  display: flex;
+  border-top: solid #595959 1px;
+  padding: 30px 0;
+  flex-direction: row;
+}
+
+.services-item-text h3{
+  font-weight: 700;
+  font-size:50px;
+  line-height: 140%;
+  letter-spacing: -2%;
+}
+
+.services-item-text p{
+  margin-top: 24px;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 140%;
+  letter-spacing: -2.5%;
+  color: #2C2825;
+}
+
+
+.services-item-img img{
+  width: 488px;
+  height: 421px;
+  border-radius: 30px;
+  object-fit: cover;
+  
+}
