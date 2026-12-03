@@ -93,3 +93,84 @@ body{
     line-height: 140%;
     letter-spacing: 2%;
 }
+
+.carousel{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 120px;
+}
+
+.carousel img{
+    width: 300px;
+    border-radius: 25px;
+}
+
+.about{
+    width: 100%;
+    margin-top: 75px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.about div{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 80px;
+    border-bottom: 1px solid #454545;
+}
+.about h1{
+    font-size: 320%;
+    font-weight: 700;
+    line-height: 140%;
+    letter-spacing: -2%;
+}
+
+.about > p{
+    margin-top: 40px;
+    margin-bottom:40px;
+}
+
+.about p{
+    text-align: center;
+    font-weight: 400;
+    line-height: 140%;
+    letter-spacing: -2.5%;
+    color: #2C2825;
+}
+
+.first-section{
+    border-top: 1px solid #454545;
+    padding-top: 100px;
+}
+
+.first-section p{
+    margin-top: -50px;
+    margin-bottom: 80px;
+}
+
+.second-section{
+    padding-top: 40px;
+}
+
+.second-section p{
+    margin-top: -50px;
+    margin-bottom: 80px;
+}
+
+.third-section{
+    padding-top: 40px;
+}
+
+.third-section p{
+    margin-top: -50px;
+    margin-bottom: 80px;
+}
+
+.penult-image{
+    width: 100%;
+    margin-top: 80px;
+}
