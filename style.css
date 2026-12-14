@@ -21,7 +21,7 @@ body{
     color: #2C2825;
     font-weight: 700;
     font-family: "Caprasimo", serif;
-    font-size: 1.5em;
+    font-size: 2em;
 }
 
 .nav-items {
@@ -177,6 +177,116 @@ body{
 }
 
 .bottom{
-    width: 98%;
+    width: 100%;
     margin-top: 200px;
+}
+
+#about{
+    margin-top: 44px;
+    font-size: 3.5em;
+}
+
+.our-story{
+    display: flex;
+    flex-direction: row;
+    margin-top: 80px;
+}
+
+.story{
+    display: flex;
+    flex-direction: row;
+}
+
+.story div{
+    display: flex;
+    flex-direction: column;
+    margin-left: 20px;
+}
+
+.indent{
+    width: 11em;
+}
+
+.indent p{
+    font-weight: 700;
+    line-height: 140%;
+    letter-spacing: 2%;
+    color:#575757;
+
+}
+
+.story img{
+    width:40em;
+    object-fit: cover;
+}
+
+.story h1{
+    font-weight: 700;
+    line-height: 140%;
+    letter-spacing: 0%;
+    font-size: 160%;
+}
+
+.story p{
+    font-weight: 700;
+    line-height: 140%;
+    letter-spacing: -2.5%;
+    color:#575757;
+}
+
+#txt{
+    margin-top: 70px;
+    font-size: 340%;
+    line-height: 110%;
+    letter-spacing: -2.5%;
+}
+
+.photos{
+    width: 115%;
+    display: flex;
+    gap: 20px;
+    margin-top: 70px;
+}
+
+.photos img{
+    width: 100%;
+}
+
+.story-text{
+    width: 100%;
+    margin-top: 70px;
+}
+
+.story-text p{
+    font-family: "Outfit", sans-serif;;
+    font-size: 210%;
+    font-weight: 500;
+    line-height: 140%;
+    letter-spacing: -1%;
+    color: #2C2825;
+}
+
+#photo4{
+    width: 115%;
+    margin-top: 70px;
+}
+
+.last-txt{
+    width: 100%;
+    margin-top: 70px;
+}
+
+.last-txt p{
+    font-family: "Outfit", sans-serif;;
+    font-size: 210%;
+    font-weight: 500;
+    line-height: 140%;
+    letter-spacing: -1%;
+    color: #2C2825;
+}
+
+.last-txt div{
+    width:22%;
+    font-size: 120%;
+    margin-top: 70px;
 }
