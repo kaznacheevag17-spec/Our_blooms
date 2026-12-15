@@ -19,8 +19,6 @@ Team
 
 My teacher and I
 
-Replace the names and roles with your actual team members.
-
 Tools Used
 
 · HTMl and CSS
@@ -45,8 +43,6 @@ Pages / Screens
 · Product page
 · About Us
 · Contact page
-
-Adjust this list to match what you actually designed.
 
 Figma Link
 
